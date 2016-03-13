@@ -4,7 +4,7 @@ This section descibes the workflow of the project.
 
 The project consists of two main branches, `master` and `dev`.
 
-The `master` branch contains only working builds with finished features ready for the public.
+The `master` branch contains only working builds with finished features ready for the public. Most commonly builds after successful milestones.
 
 The `dev` branch contains any fully or patially complete features not meant to be released to the public quite yet, but do compile and run and have passed a code review.
 
