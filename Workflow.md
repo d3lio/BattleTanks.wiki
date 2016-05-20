@@ -20,8 +20,8 @@ There are a few steps to follow when working on an open issue:
 #### Label system
 
 We have 3 types of labes for our tasks:
-* The **A**-labels stands for **area** of application
-* The **S**-labels stands for task **status**
-* The **T**-labels stands for task **type**
+* The **A**-labels mark the **area** of application
+* The **S**-labels indicate the task **status**
+* The **T**-labels define the task **type**
 
 Each task should not have more than one of each label type.
